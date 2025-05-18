@@ -7,3 +7,4 @@ git init
 git status 
 git add .   [ to add everything to be commited ]
 git add [filename  [ to commit a specific file ] ]
+git log  [ to check and list all your commit history]
