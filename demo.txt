@@ -1,0 +1,9 @@
+Today is Sunday 
+Today we are practicing git workflows 
+git is distributed versions control system 
+commonly used git commands include 
+
+git init 
+git status 
+git add .   [ to add everything to be commited ]
+git add [filename  [ to commit a specific file ] ]
