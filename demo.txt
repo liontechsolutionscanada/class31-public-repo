@@ -8,3 +8,4 @@ git status
 git add .   [ to add everything to be commited ]
 git add [filename  [ to commit a specific file ] ]
 git log  [ to check and list all your commit history]
+lets create a repository and push our changes to the remote environment 
